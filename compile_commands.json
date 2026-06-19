@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/ibbi/PROJECTS/Maze_runner/build",
+  "command": "/usr/bin/c++   -std=gnu++20 -o CMakeFiles/SFMLGame.dir/Group.cpp.o -c /home/ibbi/PROJECTS/Maze_runner/Group.cpp",
+  "file": "/home/ibbi/PROJECTS/Maze_runner/Group.cpp",
+  "output": "CMakeFiles/SFMLGame.dir/Group.cpp.o"
+}
+]
